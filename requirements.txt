@@ -1,0 +1,8 @@
+streamlit
+pandas
+python-dotenv
+httpx
+beautifulsoup4
+selenium
+langchain
+langchain-openai
